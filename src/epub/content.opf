@@ -31,24 +31,24 @@
 		<dc:title id="title">The Tempest</dc:title>
 		<meta property="file-as" refines="#title">Tempest, The</meta>
 		<dc:subject id="subject-1">Shipwreck victims--Drama</dc:subject>
-		<dc:subject id="subject-2">Fathers and daughters--Drama</dc:subject>
-		<dc:subject id="subject-3">Magicians--Drama</dc:subject>
-		<dc:subject id="subject-4">Political refugees--Drama</dc:subject>
-		<dc:subject id="subject-5">Islands--Drama</dc:subject>
-		<dc:subject id="subject-6">Spirits--Drama</dc:subject>
-		<dc:subject id="subject-7">Tragicomedy</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh2008111631</meta>
+		<dc:subject id="subject-2">Fathers and daughters--Drama</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh2008103602</meta>
+		<dc:subject id="subject-3">Magicians--Drama</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">sh2008107184</meta>
+		<dc:subject id="subject-4">Political refugees--Drama</dc:subject>
 		<meta property="authority" refines="#subject-4">LCSH</meta>
 		<meta property="term" refines="#subject-4">sh2008109680</meta>
+		<dc:subject id="subject-5">Islands--Drama</dc:subject>
 		<meta property="authority" refines="#subject-5">LCSH</meta>
 		<meta property="term" refines="#subject-5">sh2008104978</meta>
+		<dc:subject id="subject-6">Spirits--Drama</dc:subject>
 		<meta property="authority" refines="#subject-6">LCSH</meta>
 		<meta property="term" refines="#subject-6">sh2008111632</meta>
+		<dc:subject id="subject-7">Tragicomedy</dc:subject>
 		<meta property="authority" refines="#subject-7">LCSH</meta>
 		<meta property="term" refines="#subject-7">sh85136792</meta>
 		<meta property="schema:genre">Drama</meta>
